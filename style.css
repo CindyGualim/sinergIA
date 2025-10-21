@@ -1,0 +1,392 @@
+/* --- Fondo con degradado --- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background: linear-gradient(120deg, #0c257a 0%, #4b1c8c 40%, #7a35c1 100%);
+  background-attachment: fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Contenedor principal --- */
+.container {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  width: 95%;
+  max-width: 1400px;
+  padding: 3rem 4rem;
+  border-radius: 18px;
+}
+
+/* --- Lado izquierdo --- */
+.left-section {
+  flex: 1;
+  min-width: 350px;
+  max-width: 600px;
+}
+
+.logo {
+  width: 190px;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+}
+
+/* --- Íconos --- */
+.icons {
+  display: flex;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.icon {
+  width: 45px;
+  background-color: #9a5cf4;
+  padding: 10px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  transform: scale(1.15);
+  background-color: #b27fff;
+}
+
+/* --- Texto principal --- */
+.text {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  font-weight: 600;
+}
+
+.text strong {
+  color: #e0baff;
+  font-weight: 800;
+}
+
+/* --- Imagen del grupo --- */
+.right-section {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.group-img {
+  width: 43vw;
+  max-width: 750px;
+  border-radius: 0;
+  box-shadow: none;
+  margin: 0;
+}
+
+/* --- Botón Misión --- */
+.btn-mision {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.6rem;
+  background-color: #9a5cf4;
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-mision:hover {
+  background-color: #b27fff;
+  transform: scale(1.05);
+}
+
+/* --- Responsive --- */
+@media (max-width: 900px) {
+  body {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    width: 100%;
+  }
+
+  .left-section {
+    max-width: 90%;
+    z-index: 2;
+  }
+
+  .logo {
+    width: 150px;
+    margin-bottom: 1rem;
+  }
+
+  .title {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+  }
+
+  .icons {
+    justify-content: center;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .icon {
+    width: 38px;
+    padding: 8px;
+  }
+
+  .text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    font-weight: 500;
+    width: 95%;
+    margin: 0 auto;
+  }
+
+  .text strong {
+    font-size: 1rem;
+  }
+
+  .right-section {
+    position: static;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 2rem;
+  }
+
+  .group-img {
+    width: 90%;
+    max-width: 480px;
+    height: auto;
+  }
+}
+
+/* ========================================================= */
+/* --- Nueva pantalla: Misión y Visión --- */
+/* ========================================================= */
+
+.mision-vision {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #0c257a 0%, #4b1c8c 40%, #7a35c1 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  color: white;
+  text-align: center;
+}
+
+/* --- Fondo animado con círculos translúcidos --- */
+.background-circles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.background-circles span {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(81,33,155,0.15), rgba(4,62,133,0.1));
+  animation: float 12s infinite ease-in-out;
+}
+
+.background-circles span:nth-child(1) {
+  top: 10%;
+  left: 15%;
+  animation-delay: 0s;
+}
+.background-circles span:nth-child(2) {
+  top: 60%;
+  left: 25%;
+  animation-delay: 2s;
+}
+.background-circles span:nth-child(3) {
+  top: 20%;
+  right: 20%;
+  animation-delay: 4s;
+}
+.background-circles span:nth-child(4) {
+  bottom: 10%;
+  right: 15%;
+  animation-delay: 6s;
+}
+.background-circles span:nth-child(5) {
+  bottom: 30%;
+  left: 40%;
+  animation-delay: 8s;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-40px) scale(1.1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.4;
+  }
+}
+
+/* --- Círculos principales --- */
+.circle {
+  background-color: #fff;
+  border-radius: 50%;
+  width: 330px;
+  height: 330px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+/* --- Animación de aparición --- */
+.animate {
+  animation: appear 1.2s ease forwards;
+}
+
+.animate:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.animate:nth-child(4) {
+  animation-delay: 0.8s;
+}
+
+@keyframes appear {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* --- Textos internos --- */
+.mision h2 {
+  color: #043e85;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+.mision p {
+  color: #043e85;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.vision h2 {
+  color: #51219b;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+.vision p {
+  color: #51219b;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* --- Botón volver --- */
+.volver {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  z-index: 3;
+}
+
+.volver a {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  background-color: #9a5cf4;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.volver a:hover {
+  background-color: #b27fff;
+  transform: scale(1.05);
+}
+
+/* --- Responsive Misión/Vision --- */
+@media (max-width: 900px) {
+  .mision-vision {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+  }
+
+  .circle {
+    width: 240px;
+    height: 240px;
+    padding: 1.5rem;
+  }
+
+  .mision h2,
+  .vision h2 {
+    font-size: 1.1rem;
+  }
+
+  .mision p,
+  .vision p {
+    font-size: 0.85rem;
+    line-height: 1.3;
+    padding: 0 0.5rem;
+  }
+
+  .volver {
+    top: 20px;
+    left: 20px;
+  }
+
+  .volver a {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .background-circles span {
+    width: 90px;
+    height: 90px;
+  }
+}
+
